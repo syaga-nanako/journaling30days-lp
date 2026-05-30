@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ジャーナリング30DAYS｜毎朝10分、ノートを開くだけ（スマホ版）</title>
+  <meta name="description" content="自立して、自由に生きる、かっこいい女性のためのジャーナリング30DAYSマインドセットチャレンジ。毎朝10分、ノートを開くだけで人生の主導権を取り戻す。" />
+  <meta name="theme-color" content="#FDFBF8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --white: #ffffff;
+      --off-white: #FAF8F5;
+      --fv-cream: #FDFBF8;
+      --pale-gray: #F5F2EE;
+      --pale-gray-dark: #E8E4E0;
+      --pink-beige: #F8F0EB;
+      --pink-beige-light: #FBF6F3;
+      --gold: #C9A86C;
+      --gold-dark: #A68B4B;
+      --gold-light: #D4B896;
+      --gold-metallic: linear-gradient(180deg, #FAF0D0 0%, #E8C872 22%, #C9A227 42%, #A67B2B 52%, #F0D78C 72%, #D4AF37 100%);
+      --fv-rose: #bd7e85;
+      --dusty-pink: var(--fv-rose);
+      --rose-accent: var(--fv-rose);
+      --rose-warm: var(--fv-rose);
+      --text: #1A1A1A;
+      --text-soft: #3D3530;
+      --text-light: #8A817A;
+      --red-accent: #bd7e85;
+      --font-serif: "Noto Serif JP", serif;
+      --font-display: "Noto Serif JP", serif;
+      --text-glow-white: 0 0 10px rgba(255, 255, 255, 0.95), 0 0 22px rgba(255, 255, 255, 0.75), 0 1px 3px rgba(255, 255, 255, 0.9);
+      --title-stroke-shadow:
+        -2px -2px 0 #fff, 2px -2px 0 #fff,
+        -2px 2px 0 #fff, 2px 2px 0 #fff,
+        0 0 14px rgba(255, 255, 255, 0.85);
+      --max-width: 100%;
+      --wrap-pad: 1rem;
+      /* 余白リズム — 前セクション色:次セクション色 = 1:2（スマホ基準） */
+      --sp-band-colored: 1.25rem;
+      --sp-band-light: 2.5rem;
+      --sp-band-light-half: 1.25rem;
+      --sp-heading-bottom: 1rem;
+      --sp-intra: 1.25rem;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-soft: 0 4px 24px rgba(61, 53, 48, 0.06);
+      --shadow-md: 0 12px 40px rgba(61, 53, 48, 0.1);
+      --shadow-lg: 0 20px 60px rgba(61, 53, 48, 0.12);
+      --text-body: 1.25rem;
+      --text-body-sm: 0.8125rem;
+      --text-card-sub: 1.375rem;
+      --lemon: #FFF44F;
+      --fv-brown: #2B1E16;
+      --fv-gold-gradient: linear-gradient(180deg, #E5C78F 0%, #D4AF37 35%, #A67B2B 52%, #E8C872 72%, #8C5D1E 100%);
+      --fv-legibility:
+        0 0 8px rgba(255, 255, 255, 1),
+        0 0 18px rgba(255, 255, 255, 0.9),
+        0 0 36px rgba(255, 255, 255, 0.65);
+      --fv-title-stroke:
+        -2px -2px 0 #fff, 2px -2px 0 #fff,
+        -2px 2px 0 #fff, 2px 2px 0 #fff,
+        0 0 12px rgba(255, 255, 255, 0.95),
+        0 0 28px rgba(255, 255, 255, 0.75);
+    }
+
+    .body-text {
+      margin: 0 0 1.25em;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 2;
+      color: var(--text-soft);
+    }
+
+    .body-text:last-child {
+      margin-bottom: 0;
+    }
+
+    .body-text strong,
+    .offer__intro strong,
+    .message__text strong,
+    .empathy__banner-panel .body-text strong {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .text-gold {
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    .text-emphasis {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--gold-dark);
+    }
+
+    .text-rose {
+      color: var(--rose-accent);
+    }
+
+    .deco-line-text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(0.75rem, 3vw, 1.25rem);
+      font-family: var(--font-serif);
+      letter-spacing: 0.12em;
+    }
+
+    .deco-line-text::before,
+    .deco-line-text::after {
+      content: "";
+      flex: 1;
+      max-width: clamp(48px, 14vw, 88px);
+      height: 1px;
+      background: var(--text);
+      opacity: 0.55;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      line-height: 2;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      background: var(--fv-cream);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    .lp-photo {
+      filter: brightness(1.03) contrast(1.02) saturate(0.9);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .wrap {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--wrap-pad);
+    }
+
+    /* コンテンツ幅いっぱいの画像（FV・ヒーロー等で統一） */
+    .lp-media {
+      position: relative;
+      margin-left: calc(-1 * var(--wrap-pad));
+      margin-right: calc(-1 * var(--wrap-pad));
+      overflow: hidden;
+      border-radius: 0;
+    }
+
+    .lp-media > img,
+    .lp-media img {
+      width: 100%;
+      display: block;
+    }
+
+    .section-heading {
+      position: relative;
+      margin: 0 0 var(--sp-heading-bottom);
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 6.5vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-align: center;
+      color: var(--fv-rose);
+      line-height: 1.45;
+    }
+
+    .section-heading::after {
+      content: "";
+      display: block;
+      width: clamp(56px, 18vw, 88px);
+      height: 1px;
+      margin: 0.75rem auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* セクション間余白 — 色付き背景1 : 白/クリーム2 */
+    main > section {
+      display: flow-root;
+      padding: 0;
+    }
+
+    main > section.program {
+      padding-top: var(--sp-band-light-half);
+    }
+
+    main > section.target,
+    main > section.faq,
+    main > section.offer,
+    main > section.message,
+    main > section.final-cta,
+    main > section.profile {
+      padding-top: var(--sp-band-light);
+    }
+
+    main > section.target,
+    main > section.faq,
+    main > section.offer,
+    main > section.final-cta {
+      padding-bottom: var(--sp-band-colored);
+    }
+
+    main > section.profile {
+      padding-bottom: var(--sp-band-light-half);
+    }
+
+    main > section .section-heading,
+    main > section .profile__header {
+      margin-top: 0;
+    }
+
+    .section-heading::before {
+      display: none;
+    }
+
+    /* ============================================================
+       FV
+       ============================================================ */
+    .fv {
+      margin: 0;
+      padding: 0;
+      background: var(--fv-cream);
+    }
+
+    .fv__visual {
+      position: relative;
+      margin-left: calc(-1 * var(--wrap-pad));
+      margin-right: calc(-1 * var(--wrap-pad));
+      overflow: hidden;
+      border-radius: 0;
+    }
+
+    .fv__visual::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 14%;
+      background: linear-gradient(
+        180deg,
+        rgba(253, 251, 248, 0) 0%,
+        rgba(253, 251, 248, 0) 45%,
+        rgba(253, 251, 248, 0.5) 78%,
+        var(--fv-cream) 100%
+      );
+      pointer-events: none;
+    }
+
+    .fv__img {
+      width: 100%;
+      height: auto;
+      margin: 0;
+      display: block;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ============================================================
+       共感・コンセプト — エディトリアル重なり
+       ============================================================ */
+    .empathy {
+      position: relative;
+      padding: var(--sp-band-light-half) 0 0;
+      background: var(--fv-cream);
+    }
+
+    .empathy__intro {
+      position: relative;
+      margin-bottom: var(--sp-intra);
+    }
+
+    .empathy__intro-text {
+      margin: 0;
+      padding: 0;
+      text-align: left;
+    }
+
+    .empathy__insight {
+      margin-bottom: var(--sp-intra);
+    }
+
+    .empathy__insight-inner {
+      padding: clamp(1.75rem, 5vw, 2.75rem);
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+      text-align: left;
+    }
+
+    .empathy__insight-inner .body-text {
+      color: var(--text);
+    }
+
+    .empathy__highlight {
+      position: relative;
+      margin: var(--sp-intra) 0 0;
+      padding: clamp(1.75rem, 5vw, 2.5rem) clamp(1.5rem, 5vw, 2rem);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(201, 168, 108, 0.45);
+      border-radius: var(--radius-sm);
+      text-align: center;
+      box-shadow: none;
+    }
+
+    .empathy__highlight::before,
+    .empathy__highlight::after {
+      display: none;
+    }
+
+    .empathy__highlight-text {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 6vw, 2rem);
+      font-weight: 700;
+      line-height: 1.85;
+      letter-spacing: 0.08em;
+      color: var(--fv-rose);
+    }
+
+    .empathy__banner-wrap {
+      margin: 0 auto;
+      max-width: var(--max-width);
+      padding: 0 var(--wrap-pad);
+    }
+
+    .empathy__banner {
+      position: relative;
+      margin: 0 calc(-1 * var(--wrap-pad));
+      min-height: min(85vw, 420px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(2rem, 6vw, 3rem) var(--wrap-pad);
+      border-radius: 0;
+      overflow: hidden;
+    }
+
+    .empathy__banner-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .empathy__banner-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .empathy__banner-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        180deg,
+        rgba(250, 248, 245, 0) 0%,
+        rgba(250, 248, 245, 0.15) 50%,
+        rgba(250, 248, 245, 0.15) 100%
+      );
+      pointer-events: none;
+    }
+
+    .empathy__banner-panel {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      margin: 0;
+      padding: clamp(1.75rem, 5vw, 2.75rem);
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      text-align: left;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+    }
+
+    .empathy__banner-panel .body-text {
+      color: var(--text);
+    }
+
+    /* ============================================================
+       Before / After — ヒーロー画像 + シンプル箇条書き
+       ============================================================ */
+    .ba {
+      position: relative;
+      padding: 0 0 var(--sp-band-light-half);
+      background: var(--fv-cream);
+    }
+
+    .ba-part {
+      margin-bottom: 0;
+    }
+
+    .ba-part:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .ba-part--before {
+      background: #F3F0EC;
+      padding: 0 0 var(--sp-band-colored);
+    }
+
+    .ba-part--after {
+      background: linear-gradient(180deg, #FFFCF8 0%, #FFF6EE 45%, #FFF0E4 100%);
+      padding: 0 0 var(--sp-band-colored);
+    }
+
+    .ba-part__hero {
+      position: relative;
+    }
+
+    .ba-part__visual {
+      position: relative;
+      margin: 0 calc(-1 * var(--wrap-pad));
+      height: min(52vw, 360px);
+      overflow: hidden;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    .ba-part--after .ba-part__visual {
+      box-shadow: none;
+    }
+
+    .ba-part--before .ba-part__visual {
+      box-shadow: none;
+    }
+
+    .ba-part--before .ba-part__visual::before,
+    .ba-part--after .ba-part__visual::before {
+      display: none;
+    }
+
+    .ba-part__visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
+    .ba-part--before .ba-part__visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(243, 240, 236, 0) 0%,
+        rgba(243, 240, 236, 0) 52%,
+        rgba(255, 255, 255, 0.35) 72%,
+        rgba(255, 255, 255, 0.92) 90%,
+        #ffffff 100%
+      );
+    }
+
+    .ba-part--after .ba-part__visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0) 58%,
+        rgba(255, 255, 255, 0.45) 78%,
+        rgba(255, 255, 255, 0.96) 92%,
+        #ffffff 100%
+      );
+    }
+
+    .ba-part--before .ba-part__visual img {
+      transform: scaleX(-1);
+      filter: brightness(0.9) saturate(0.82) contrast(0.98);
+    }
+
+    .ba-part--after .ba-part__visual img {
+      filter: brightness(1.1) saturate(1.06) contrast(1.02);
+    }
+
+    .ba-part__title {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      margin: 0;
+      padding: 0;
+      width: max-content;
+      max-width: calc(100% - 2rem);
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 6.5vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-align: center;
+      color: var(--fv-rose);
+      text-shadow:
+        0 0 10px rgba(255, 255, 255, 1),
+        0 0 22px rgba(255, 255, 255, 0.95),
+        0 0 44px rgba(255, 255, 255, 0.88),
+        0 2px 6px rgba(255, 255, 255, 0.92);
+    }
+
+    .ba-part--after .ba-part__title {
+      color: var(--gold-dark);
+      text-shadow:
+        0 0 6px rgba(255, 255, 255, 1),
+        0 0 14px rgba(255, 255, 255, 1),
+        0 0 28px rgba(255, 255, 255, 0.98),
+        0 0 44px rgba(255, 255, 255, 0.94),
+        0 0 64px rgba(255, 255, 255, 0.88),
+        0 0 88px rgba(255, 255, 255, 0.8),
+        0 0 112px rgba(255, 255, 255, 0.72),
+        0 0 140px rgba(255, 252, 248, 0.62),
+        0 0 168px rgba(255, 250, 240, 0.5),
+        0 2px 24px rgba(255, 255, 255, 0.9),
+        0 4px 40px rgba(255, 255, 255, 0.75);
+    }
+
+    .ba-part__title em {
+      font-style: normal;
+      color: var(--fv-rose);
+    }
+
+    .ba-part__body {
+      position: relative;
+      z-index: 2;
+      margin: -2.75rem 0.5rem 0;
+      padding: 1.125rem 1rem;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .ba-part--before .ba-part__body {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(138, 129, 122, 0.18);
+      box-shadow: 0 4px 20px rgba(61, 53, 48, 0.06);
+    }
+
+    .ba-part--after .ba-part__body {
+      background: #ffffff;
+      border: 2px solid rgba(201, 168, 108, 0.45);
+      box-shadow: 0 16px 48px rgba(201, 168, 108, 0.22);
+    }
+
+    .ba-bullet-list {
+      margin: 0;
+      padding: 0 0 0 1.35em;
+      list-style: disc;
+    }
+
+    .ba-bullet-list li {
+      margin-bottom: clamp(0.75rem, 2.5vw, 1rem);
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 1.9;
+      color: var(--text-soft);
+    }
+
+    .ba-part--before .ba-bullet-list li {
+      color: var(--text-soft);
+    }
+
+    .ba-part--after .ba-bullet-list li {
+      color: var(--text);
+    }
+
+    .ba-bullet-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .ba-part--after .ba-bullet-list li::marker {
+      color: var(--gold);
+    }
+
+    .ba__closing {
+      position: relative;
+      margin: var(--sp-intra) auto 0;
+      max-width: var(--max-width);
+      padding: clamp(2rem, 6vw, 3rem) clamp(1.5rem, 5vw, 2.5rem);
+      text-align: center;
+      background: linear-gradient(135deg, var(--pink-beige-light) 0%, var(--white) 50%, var(--pink-beige-light) 100%);
+      border: 2px solid var(--gold);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+    }
+
+    .ba__closing::before,
+    .ba__closing::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: clamp(56px, 18vw, 88px);
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .ba__closing::before { top: 1.25rem; }
+    .ba__closing::after { bottom: 1.25rem; }
+
+    .after__closing-text {
+      position: relative;
+      margin: 0;
+      padding: 0 clamp(0.5rem, 3vw, 1rem);
+      font-family: var(--font-serif);
+      font-size: clamp(0.85rem, 3.6vw, 1.85rem);
+      font-weight: 700;
+      line-height: 1.75;
+      letter-spacing: 0.06em;
+      color: var(--text);
+    }
+
+    .after__closing-line {
+      display: block;
+      white-space: normal;
+    }
+
+    .bubble__text {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 1.85;
+      color: var(--text-soft);
+    }
+
+    .diamond-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .diamond-list li {
+      position: relative;
+      margin-bottom: clamp(0.85rem, 2.5vw, 1rem);
+      padding: clamp(0.85rem, 3vw, 1.15rem) clamp(1rem, 3.5vw, 1.35rem) clamp(0.85rem, 3vw, 1.15rem) 1.75rem;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 1.9;
+      color: var(--text);
+      border-radius: var(--radius-sm);
+    }
+
+    .diamond-list li:last-child { margin-bottom: 0; }
+
+    .diamond-list li::before {
+      display: none;
+    }
+
+    .diamond-list li {
+      padding-left: clamp(1rem, 3.5vw, 1.35rem);
+    }
+
+    /* ============================================================
+       Program
+       ============================================================ */
+    .program {
+      position: relative;
+      background: var(--fv-cream);
+    }
+
+    .program-cards {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-intra);
+    }
+
+    .program-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .program-card:nth-child(even) {
+      direction: ltr;
+    }
+
+    .program-card:nth-child(even) > * {
+      direction: ltr;
+    }
+
+    .program-card__image {
+      position: relative;
+      margin: 0 calc(-1 * var(--wrap-pad));
+      border-radius: 0;
+      overflow: hidden;
+      box-shadow: none;
+    }
+
+    .program-card__image::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 32%;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.88) 72%, #ffffff 100%);
+      pointer-events: none;
+    }
+
+    .program-card__image img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .program-card__body {
+      position: relative;
+      z-index: 2;
+      margin: -2.5rem 0.5rem 0;
+      padding: 1.125rem 1rem;
+      background: var(--white);
+      border: 1px solid rgba(201, 168, 108, 0.22);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+    }
+
+    .program-card__title {
+      display: block;
+      margin: 0 0 0.5rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 6.5vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: 0.06em;
+      color: var(--gold-dark);
+    }
+
+    .program-card__subtitle {
+      display: block;
+      margin: 0 0 1rem;
+      font-family: var(--font-serif);
+      font-size: var(--text-card-sub);
+      font-weight: 700;
+      line-height: 1.7;
+      letter-spacing: 0.1em;
+      color: var(--rose-accent);
+    }
+
+    .program-card__desc {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 1.9;
+      color: var(--text);
+    }
+
+    /* ============================================================
+       Target
+       ============================================================ */
+    .target {
+      position: relative;
+      background: var(--fv-cream);
+    }
+
+    .target__box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(201, 168, 108, 0.28);
+      padding: clamp(1.5rem, 5vw, 2.5rem);
+      box-shadow: 0 8px 32px rgba(166, 139, 75, 0.08);
+    }
+
+    .check-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .check-list li {
+      position: relative;
+      margin-bottom: clamp(0.85rem, 2.5vw, 1rem);
+      padding-left: 2.1rem;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 1.85;
+      color: var(--text);
+      text-align: left;
+      white-space: normal;
+    }
+
+    .check-list li:last-child { margin-bottom: 0; }
+
+    .check-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.35em;
+      width: 20px;
+      height: 20px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A68B4B' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E") center/contain no-repeat;
+    }
+
+    /* ============================================================
+       FAQ
+       ============================================================ */
+    .faq {
+      position: relative;
+      background: var(--white);
+    }
+
+    .faq__list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-intra);
+    }
+
+    .faq__item {
+      padding: clamp(1.5rem, 5vw, 2rem);
+      background: var(--fv-cream);
+      border: 1px solid rgba(189, 126, 133, 0.22);
+      border-radius: var(--radius-md);
+    }
+
+    .faq__q {
+      margin: 0 0 1rem;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 700;
+      line-height: 2;
+      letter-spacing: 0.04em;
+      color: var(--fv-rose);
+    }
+
+    .faq__q::before {
+      content: "Q. ";
+      color: var(--gold-dark);
+    }
+
+    .faq__a {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 2;
+      color: var(--text-soft);
+      text-align: left;
+    }
+
+    .faq__a::before {
+      content: "A. ";
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* ============================================================
+       Offer — 画像と価格パネルの重なり
+       ============================================================ */
+    .offer {
+      position: relative;
+      background: linear-gradient(180deg, var(--pink-beige-light) 0%, var(--fv-cream) 100%);
+      overflow: hidden;
+    }
+
+    .offer::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .offer__content {
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    .offer__intro {
+      margin: 0 0 1.25em;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 2.2;
+      color: var(--text-soft);
+      text-align: left;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .offer__intro:last-of-type {
+      margin-bottom: var(--sp-heading-bottom);
+    }
+
+    .offer__intro strong {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.05em;
+      letter-spacing: 0.04em;
+      color: var(--gold-dark);
+    }
+
+    .price-box {
+      margin: 0 auto;
+      max-width: 100%;
+      padding: clamp(2rem, 6vw, 3rem) clamp(1.25rem, 4vw, 2rem);
+      border: 2px solid var(--gold);
+      border-radius: var(--radius-lg);
+      text-align: center;
+      background: var(--white);
+      box-shadow: 0 16px 48px rgba(166, 139, 75, 0.18);
+    }
+
+    .price-box__urgency {
+      display: none;
+    }
+
+    .price-box__name {
+      margin: 0 0 1.25rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 5.5vw, 2rem);
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: 0.08em;
+      color: var(--text);
+    }
+
+    .price-box__old {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.05rem, 4.2vw, 1.25rem);
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: 0.02em;
+      color: #B07070;
+      white-space: nowrap;
+    }
+
+    .price-box__old del {
+      text-decoration: line-through;
+      text-decoration-thickness: 3px;
+    }
+
+    .price-box__arrow {
+      margin: 0.5rem 0 0.75rem;
+      font-size: clamp(2rem, 8vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .price-box__label {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.25rem, 5.5vw, 1.5rem);
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+      text-align: center;
+      color: #000000;
+    }
+
+    .price-box__new {
+      margin: 0 0 1.25rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 7vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: 0.04em;
+      background: var(--fv-gold-gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .price-box__note {
+      margin: 0;
+      font-size: clamp(0.9rem, 3vw, 1rem);
+      line-height: 1.8;
+      color: var(--text-light);
+    }
+
+    .price-box__countdown {
+      margin: 1.75rem 0 0;
+      padding: clamp(1.15rem, 3.5vw, 1.5rem);
+      background: var(--pink-beige-light);
+      border: 1px solid rgba(201, 168, 108, 0.35);
+      border-radius: var(--radius-sm);
+    }
+
+    .price-box__countdown-label {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1rem, 3.5vw, 1.15rem);
+      font-weight: 700;
+      color: var(--fv-rose);
+    }
+
+    .price-box__countdown-timer {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6875rem, 5.6vw, 3rem);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      line-height: 1.15;
+      white-space: nowrap;
+      color: var(--gold-dark);
+    }
+
+    /* ============================================================
+       Message — 画像上にテキスト重なり
+       ============================================================ */
+    .message {
+      position: relative;
+      background: var(--fv-cream);
+    }
+
+    .message > .wrap > .section-heading:first-child {
+      margin-bottom: var(--sp-heading-bottom);
+    }
+
+    .message__layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      margin-top: 0;
+    }
+
+    .message__visual {
+      position: relative;
+      margin: 0 calc(-1 * var(--wrap-pad));
+      min-height: min(62vw, 400px);
+      overflow: hidden;
+    }
+
+    .message__visual img {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+    }
+
+    .message__visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(253, 251, 248, 0.15) 0%,
+        rgba(255, 255, 255, 0.05) 42%,
+        rgba(255, 255, 255, 0.55) 72%,
+        rgba(255, 255, 255, 0.94) 92%,
+        #ffffff 100%
+      );
+    }
+
+    .message__content {
+      position: relative;
+      z-index: 2;
+      margin: -3rem clamp(0.5rem, 3vw, 1rem) 0;
+      max-width: none;
+      padding: clamp(1.75rem, 5vw, 2.75rem);
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      text-align: left;
+    }
+
+    .message__text {
+      margin: 0 0 clamp(1.5rem, 4vw, 2rem);
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 2.3;
+      color: var(--text);
+    }
+
+    .message__text:last-of-type { margin-bottom: 0; }
+
+    .message__text--lead {
+      margin-bottom: clamp(2rem, 5vw, 2.5rem);
+      font-size: clamp(1.1875rem, 5vw, 1.375rem);
+      line-height: 1.65;
+      letter-spacing: 0.06em;
+      text-align: left;
+    }
+
+    .message__text--lead strong {
+      font-weight: 700;
+      color: var(--text);
+      background: none;
+      -webkit-text-fill-color: var(--text);
+    }
+
+    .message__text--closing {
+      margin-top: clamp(0.5rem, 2vw, 1rem);
+      font-size: clamp(1.125rem, 4.8vw, 1.3125rem);
+      line-height: 1.65;
+      letter-spacing: 0.06em;
+      text-align: left;
+    }
+
+    .message__text--closing strong {
+      font-weight: 700;
+      color: var(--gold-dark);
+    }
+
+    /* ============================================================
+       Final CTA
+       ============================================================ */
+    .final-cta {
+      background: var(--fv-cream);
+      text-align: center;
+    }
+
+    .final-cta .wrap {
+      max-width: var(--max-width);
+    }
+
+    .cta-wrapper {
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .cta-countdown {
+      margin: 0 0 1.25rem;
+      padding: clamp(1.15rem, 3.5vw, 1.5rem);
+      background: var(--pink-beige-light);
+      border: 1px solid rgba(201, 168, 108, 0.35);
+      border-radius: var(--radius-sm);
+      text-align: center;
+    }
+
+    .cta-countdown__label {
+      margin: 0 0 0.5rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 3.5vw, 1.15rem);
+      font-weight: 700;
+      color: var(--fv-rose);
+    }
+
+    .cta-countdown__timer {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6875rem, 5.6vw, 3rem);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      line-height: 1.15;
+      white-space: nowrap;
+      color: var(--gold-dark);
+    }
+
+    .cta-button {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35em;
+      width: 100%;
+      min-height: 4.25rem;
+      padding: 1.125rem 1.25rem;
+      font-family: var(--font-serif);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      color: #000000;
+      background: var(--lemon);
+      border: 2px solid #000000;
+      border-radius: var(--radius-lg);
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+      animation: cta-attention 2.4s ease-in-out infinite;
+    }
+
+    .cta-button__lead {
+      font-size: 1.125rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .cta-button__main {
+      font-size: 1.0625rem;
+      font-weight: 900;
+      line-height: 1.35;
+    }
+
+    @keyframes cta-attention {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+      }
+      50% {
+        transform: translateY(-5px) scale(1.025);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+      }
+    }
+
+    .cta-button:hover {
+      animation-play-state: paused;
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2);
+    }
+
+    .cta-button:active {
+      transform: translateY(-1px) scale(1.01);
+    }
+
+    /* ============================================================
+       Profile — 重なりカード
+       ============================================================ */
+    .profile {
+      position: relative;
+      background: var(--pink-beige-light);
+    }
+
+    .profile__header {
+      margin: 0 0 var(--sp-heading-bottom);
+      padding: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 6.5vw, 1.65rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-align: center;
+      color: var(--gold-dark);
+      background: none;
+      border: none;
+      border-radius: 0;
+      line-height: 1.45;
+    }
+
+    .profile__header::after {
+      content: "";
+      display: block;
+      width: clamp(56px, 18vw, 88px);
+      height: 1px;
+      margin: 0.75rem auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .profile__layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--sp-intra);
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .profile__top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--sp-intra);
+      align-items: start;
+    }
+
+    .profile__visual {
+      position: relative;
+      margin: 0 calc(-1 * var(--wrap-pad));
+      width: auto;
+      max-width: none;
+      border-radius: 0;
+      overflow: hidden;
+      box-shadow: none;
+    }
+
+    .profile__visual img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 15%;
+    }
+
+    .profile__titles {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .profile__titles li {
+      margin-bottom: 0.35em;
+      font-family: var(--font-serif);
+      font-size: clamp(1.05rem, 3.8vw, 1.2rem);
+      line-height: 1.85;
+      color: var(--text);
+      text-align: left;
+    }
+
+    .profile__titles li:last-child { margin-bottom: 0; }
+
+    .profile__bio {
+      margin: var(--sp-intra) 0 0;
+      text-align: left;
+    }
+
+    .profile__bio p {
+      margin: 0 0 1.25em;
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 600;
+      line-height: 2;
+      color: var(--text-soft);
+    }
+
+    .profile__bio p:last-child { margin-bottom: 0; }
+
+    .profile__bio strong,
+    .profile__accent {
+      font-weight: 700;
+      color: var(--fv-rose);
+    }
+
+    /* ============================================================
+       Footer
+       ============================================================ */
+    .footer {
+      background: var(--pale-gray-dark);
+      padding: var(--sp-band-colored) 0;
+      text-align: center;
+    }
+
+    .footer__links {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer__link {
+      font-size: clamp(0.75rem, 2.5vw, 0.85rem);
+      color: var(--text-soft);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer__link:hover { color: var(--text); }
+
+    .footer__copy {
+      margin: 1rem 0 0;
+      font-size: clamp(0.7rem, 2.2vw, 0.75rem);
+      color: var(--text-light);
+    }
+
+    @media (min-width: 768px) {
+      :root {
+        --max-width: 880px;
+        --wrap-pad: clamp(1.25rem, 5vw, 2.5rem);
+        --sp-band-colored: clamp(1.5rem, 5vw, 2.5rem);
+        --sp-band-light: clamp(3rem, 10vw, 5rem);
+        --sp-band-light-half: clamp(1.5rem, 5vw, 2.5rem);
+        --sp-heading-bottom: clamp(1.25rem, 4vw, 1.75rem);
+        --sp-intra: clamp(1.5rem, 5vw, 2.5rem);
+        --text-body: clamp(1.5rem, 4.8vw, 1.65rem);
+        --text-body-sm: clamp(1.2rem, 3.8vw, 1.35rem);
+        --text-card-sub: clamp(1.45rem, 4.2vw, 1.6rem);
+      }
+
+      .price-box__old {
+        font-size: clamp(1.75rem, 7vw, 2.75rem);
+        letter-spacing: 0.04em;
+      }
+
+      .price-box__label {
+        font-size: clamp(1.75rem, 7vw, 2.75rem);
+        line-height: 1.35;
+      }
+
+      .section-heading,
+      .profile__header,
+      .ba-part__title {
+        font-size: clamp(1.85rem, 7.5vw, 2.75rem);
+      }
+
+      .empathy__banner {
+        min-height: clamp(480px, 68vw, 640px);
+      }
+
+      .ba-part__visual {
+        height: clamp(300px, 58vw, 500px);
+      }
+
+      .message__visual {
+        min-height: clamp(360px, 65vw, 520px);
+      }
+
+      .message__content {
+        margin: clamp(-7rem, -20vw, -4.5rem) clamp(0.75rem, 4vw, 1.5rem) 0;
+      }
+
+      .program-card:nth-child(even) {
+        direction: rtl;
+      }
+
+      .cta-button {
+        min-height: clamp(4.75rem, 16vw, 6.25rem);
+        padding: clamp(1.5rem, 5vw, 2rem) clamp(1.75rem, 6vw, 3rem);
+      }
+
+      .cta-button__lead {
+        font-size: clamp(1.05rem, 4vw, 1.2rem);
+      }
+
+      .cta-button__main {
+        font-size: clamp(1.35rem, 5.4vw, 1.85rem);
+      }
+
+      .ba-part__body {
+        margin: clamp(-5rem, -14vw, -3.5rem) clamp(0.75rem, 4vw, 1.5rem) 0;
+        padding: clamp(1.5rem, 5vw, 2.25rem);
+      }
+
+      .program-card__body {
+        margin: clamp(-4rem, -12vw, -2.75rem) clamp(0.75rem, 4vw, 1.5rem) 0;
+        padding: clamp(1.5rem, 5vw, 2rem);
+      }
+
+      .message__text--lead {
+        font-size: clamp(1.65rem, 5.8vw, 2rem);
+        line-height: 1.75;
+        letter-spacing: 0.08em;
+        text-align: left;
+      }
+
+      .message__text--closing {
+        font-size: clamp(1.55rem, 5.2vw, 1.85rem);
+        line-height: 1.75;
+        letter-spacing: 0.08em;
+        text-align: left;
+      }
+
+      .profile__top {
+        grid-template-columns: minmax(220px, 320px) 1fr;
+        align-items: start;
+      }
+
+      .profile__visual {
+        margin: 0;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body class="lp-sp">
+
+  <!-- ========== FV ========== -->
+  <header class="fv">
+    <div class="wrap">
+      <h1 class="visually-hidden">ジャーナリング30DAYS マインドセットチャレンジ</h1>
+      <div class="fv__visual">
+        <img class="fv__img" src="assets/fv-main.png" alt="いつからでも、変われる。ジャーナリング30DAYS マインドセットチャレンジ" width="842" height="1024" loading="eager" fetchpriority="high" decoding="async" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== 共感・コンセプト ========== -->
+    <section class="empathy">
+      <div class="empathy__intro wrap">
+        <div class="empathy__intro-text">
+          <p class="body-text">朝起きて、まずスマホを開く。</p>
+          <p class="body-text">旅先から働いている人、自由に生きていそうな人…誰かの順調そうなタイムラインを見て、なんだか自分だけ立ち止まっているような気持ちになる。</p>
+          <p class="body-text">「私も何かしなきゃ」と思うのに、何から始めればいいかわからない。</p>
+          <p class="body-text">学んでも学んでも、「もう少し準備してから」と、いつの間にか動けなくなっている。</p>
+          <p class="body-text">無意識に比較して、落ち込んで、ついまた検索して、また比較して……</p>
+          <p class="body-text">そんな毎日を繰り返していませんか？</p>
+        </div>
+      </div>
+
+      <div class="empathy__insight wrap">
+        <div class="empathy__insight-inner">
+          <p class="body-text">もし、あなたが今そんな状態にいるとしても、不思議なことではありません。</p>
+          <p class="body-text">情報があふれる今の時代、私たちは自然と「答え」を外に求めてしまうのです。</p>
+          <p class="body-text">検索すれば、誰かの正解は見つかる。でも、それはあなたの正解ではない。</p>
+          <p class="body-text">AIに聞けば、もっともらしい答えが返ってくる。でも、それはあなたの人生の答えではない。</p>
+          <p class="body-text">本当の答えは、スマホの中にも、AIの中にも、他人の投稿の中にもありません。</p>
+          <div class="empathy__highlight">
+            <p class="empathy__highlight-text">答えは、<br>あなた自身の中に<br>あるんです。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="empathy__banner-wrap">
+        <div class="empathy__banner">
+          <div class="empathy__banner-bg">
+            <img class="lp-photo" src="assets/concept-journaling-bg.png" alt="" width="1536" height="1024" loading="eager" decoding="async" />
+          </div>
+          <div class="empathy__banner-panel">
+            <p class="body-text">だから、私は「ジャーナリング」をおすすめしています。</p>
+            <p class="body-text">お気に入りのノートと、お気に入りのペンを用意して、コーヒーを片手に、朝の10分だけ、自分と向き合う。</p>
+            <p class="body-text">難しいことは何もありません。</p>
+            <p class="body-text">毎朝ひとつ、「本当の自分に出会う問い」に答えるだけ。</p>
+            <p class="body-text">その小さな習慣が、あなたの人生の主導権を、あなた自身の手に取り戻してくれます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Before / After ========== -->
+    <section class="ba">
+      <div class="ba-part ba-part--before">
+        <div class="ba-part__hero wrap">
+          <div class="ba-part__visual">
+            <img class="lp-photo" src="assets/before-hero.png" alt="" width="1200" height="800" loading="lazy" />
+            <h2 class="ba-part__title">受ける前のあなた</h2>
+          </div>
+          <div class="ba-part__body">
+            <ul class="ba-bullet-list">
+              <li>朝起きて、まずインスタを開いて、誰かの成功投稿を見てはため息</li>
+              <li>「またフォロワー減ってる…」「私の発信、誰も見てないんじゃ」が口癖</li>
+              <li>投稿のネタが浮かばず、3日に1回投稿するのがやっと</li>
+              <li>学んでも学んでも「もっと準備してから」と動けない</li>
+              <li>「あの人はフォロワー1万人いるのに、私は…」と、比較癖が止まらない</li>
+              <li>お金の話になると、なぜか申し訳ない気持ちになる</li>
+              <li>誰にも相談できず、夜中にスマホを握りしめて検索する</li>
+              <li>月末に通帳を見て、また小さくため息をつく</li>
+              <li>一歩踏み出す前に、自分で自分にブレーキをかけている。自覚はあるのに、外せない</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ba-part ba-part--after">
+        <div class="ba-part__hero wrap">
+          <div class="ba-part__visual">
+            <img class="lp-photo" src="assets/after-hero.png" alt="" width="1200" height="800" loading="lazy" />
+            <h2 class="ba-part__title">30日後のあなた</h2>
+          </div>
+          <div class="ba-part__body">
+            <ul class="ba-bullet-list">
+              <li>朝起きて、ジャーナリング。今日の問いに5分向き合って、頭がスッキリ整う</li>
+              <li>「私の発信には、ちゃんと届けたい相手がいる」と思えるようになる</li>
+              <li>投稿ネタが日記から自然に生まれる。1日3つ書きたいことが出てくる</li>
+              <li>思いついた瞬間に手が動く。完璧じゃないまま、出せるようになる</li>
+              <li>他人と比較するヒマがない。自分のお客さんは誰か、明確に言える</li>
+              <li>お金を受け取ることは、相手への敬意だと知っている</li>
+              <li>通帳を見るのが、楽しみになっている（月収が10倍になった受講生もいます）</li>
+              <li>ブレーキの正体がわかった上で、それでも踏み出せる自分になっている</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Program ========== -->
+    <section class="program">
+      <div class="wrap">
+        <h2 class="section-heading">ジャーナリング30DAYSに<br>含まれるもの</h2>
+
+        <div class="program-cards">
+          <article class="program-card">
+            <div class="program-card__image">
+              <img class="lp-photo" src="assets/product-questions.png" alt="" width="800" height="500" loading="lazy" />
+            </div>
+            <div class="program-card__body">
+              <h3 class="program-card__title">人生を変える問い30個</h3>
+              <p class="program-card__subtitle">── 自分の「軸」が、はっきりする</p>
+              <p class="program-card__desc">毎日ひとつ、自分に問いかける「問い」をご用意しました。答えていくうちに、ぼんやりしていた「やりたいこと」がくっきり見えてきて、「何を書こう」と悩んでいた発信のネタも、自然とあふれてくるようになります。</p>
+            </div>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card__image">
+              <img class="lp-photo" src="assets/product-books.png" alt="" width="800" height="500" loading="lazy" />
+            </div>
+            <div class="program-card__body">
+              <h3 class="program-card__title">オススメ書籍21冊</h3>
+              <p class="program-card__subtitle">── 本選びで、もう迷わない</p>
+              <p class="program-card__desc">「何を読めばいいかわからない」という迷いをなくすための厳選リスト。時間を無駄にしない、本当に読む価値のある本だけを集めました。</p>
+            </div>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card__image">
+              <img class="lp-photo" src="assets/product-videos.png" alt="" width="800" height="500" loading="lazy" />
+            </div>
+            <div class="program-card__body">
+              <h3 class="program-card__title">オススメ動画9本</h3>
+              <p class="program-card__subtitle">── 検索の沼から抜け出す</p>
+              <p class="program-card__desc">私が実際に学びを得た動画を厳選。あれこれ探し回らなくても、質の高いインプットだけに集中できます。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Target ========== -->
+    <section class="target">
+      <div class="wrap">
+        <h2 class="section-heading">こんな方におすすめ</h2>
+        <div class="target__box">
+          <ul class="check-list">
+            <li>毎日SNSを見て、誰かと自分を比べてしまう方</li>
+            <li>「やりたいことがわからない」とモヤモヤしている方</li>
+            <li>学んでばかりで、なかなか行動に移せない方</li>
+            <li>自分の軸がブレやすいと感じている方</li>
+            <li>朝の時間をもっと有意義に使いたい方</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq">
+      <div class="wrap">
+        <h2 class="section-heading">よくあるご質問（Q&amp;A）</h2>
+        <div class="faq__list">
+          <article class="faq__item">
+            <h3 class="faq__q">ジャーナリングって難しくないですか？経験がなくても大丈夫？</h3>
+            <p class="faq__a">はい、まったく問題ありません。毎日届く「問い」に答えるだけ。書き方の正解はありません。誰かに見せるものでもないので、気負う必要はありません。あなたの言葉で、あなたのノートに書いていくだけで大丈夫です。</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">毎朝10分、本当に続けられますか？</h3>
+            <p class="faq__a">長時間の作業は必要ありません。コーヒーを片手に。通勤前の5分でもOKです。「問い」に答えるほど、自分の中のモヤモヤがスッキリし、次の「問い」が届くのが待ち遠しくなってきます。自分にできるタイミングで、マイペースに続けていただければ大丈夫です。</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">セミナーとは何が違いますか？</h3>
+            <p class="faq__a">違いは「答えをどこに探すか」です。セミナーやコンサルは、誰かの正解を教わる場所。ジャーナリングは、自分の中の答えを見つける習慣です。教わった答えは、どこか腑に落ちなくて結局動けないままになりがちです。でも、自分の中から見つけた答えなら、迷いなく動ける力になります。</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">購入後、すぐ始められますか？</h3>
+            <p class="faq__a">はい。お申し込み後、すぐ自動返信で【Day1】が届きます。「人生を変える問い」を毎日メールでお届けしますので、チェックして、お気に入りのノートに答えを書いてみてください。本当の自分に出会い、30日後にはブレない自分へ。そして、理想とする人生へ進めるようになります。</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">1日できなかったら、もうダメですか？</h3>
+            <p class="faq__a">ダメではありません。一流の人ほど、うまくいかない日があっても引きずらず、すっと切り替えて次に向かいます。違いは「完璧さ」ではなく「立ち直りの早さ」です。できなかった日は責めずに、次の日にまたノートを開けばいい。その繰り返しが、自立した自分を作っていきます。</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__q">高い講座に行く前に、これだけでも意味はありますか？</h3>
+            <p class="faq__a">はい、むしろ最初に取り組む価値があります。学びを増やす前に、自分の軸が整うと、必要な情報の見分けがつくようになります。結果として、遠回りの学び方を減らし、次の一歩が早くなります。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Offer ========== -->
+    <section class="offer">
+      <div class="wrap">
+        <h2 class="section-heading">参加費用</h2>
+        <div class="offer__content">
+          <p class="offer__intro">
+            このジャーナリング30DAYSで手に入るのは、人生を変える30個の問いだけではありません。毎朝10分、自分と向き合う習慣。他人と比較して落ち込む時間が消えること。「何を書こう」と悩まずに、言葉が自然に湧いてくる毎日。そして何より、人生の主導権を、自分の手に取り戻し、理想の人生へ進めるようになること。
+          </p>
+          <p class="offer__intro">
+            もしこれを、セミナーやコンサルで手に入れようとしたら、数万円、数十万円かかってもおかしくありません。
+          </p>
+          <p class="offer__intro">
+            でも私は、「まずはノートと向き合うことから始めてほしい」という想いで、この価格にしました。
+          </p>
+
+            <div class="price-box">
+              <p class="price-box__name">ジャーナリング30DAYS</p>
+              <p class="price-box__old">定価：<del>33,333円（税込）</del></p>
+              <p class="price-box__arrow">↓</p>
+              <p class="price-box__label">Debut記念<br>3日間限定価格</p>
+              <p class="price-box__new">22,222円（税込）</p>
+              <p class="price-box__note">※3日間限定の特別価格です。お見逃しなく。</p>
+              <div class="price-box__countdown">
+                <p class="price-box__countdown-label">特別価格が終了するまで</p>
+                <div class="price-box__countdown-timer js-countdown" id="countdown">3日0時間0秒</div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Message ========== -->
+    <section class="message">
+      <div class="wrap">
+        <h2 class="section-heading">Message</h2>
+        <div class="message__layout">
+          <div class="message__visual">
+            <img class="lp-photo" src="assets/message-visual.png" alt="" width="560" height="560" loading="lazy" />
+          </div>
+          <div class="message__content">
+            <p class="message__text message__text--lead"><strong>「書くことは、<br>いちばんの自分への投資」</strong></p>
+            <p class="message__text">私はそう思っています。</p>
+            <p class="message__text">高いセミナーに通わなくても、誰かに相談しなくても、まずはノートと向き合うだけでいい。</p>
+            <p class="message__text">毎朝10分、自分と対話する習慣が、あなたの未来を変えていきます。</p>
+            <p class="message__text">30日後、ぶれない私でいるために。</p>
+            <p class="message__text">他人のタイムラインに心を乱されることなく、行きたい場所で、会いたい人と、やりたい仕事をしている。</p>
+            <p class="message__text">そんな毎日は、特別な誰かのものじゃありません。毎朝ノートを開く、その小さな一歩の先にあります。</p>
+            <p class="message__text message__text--closing"><strong>今日から、<br>始めてみませんか？</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Final CTA ========== -->
+    <section class="final-cta">
+      <div class="wrap">
+        <div class="cta-wrapper">
+          <div class="cta-countdown">
+            <p class="cta-countdown__label">特別価格が終了するまで</p>
+            <div class="cta-countdown__timer js-countdown">3日0時間0秒</div>
+          </div>
+          <a class="cta-button js-offer-trigger" href="REPLACE_WITH_CHECKOUT_URL">
+            <span class="cta-button__lead">▶︎ 今すぐ本当の自分に出会う</span>
+            <span class="cta-button__main">ジャーナリング30DAYSを始める</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Profile ========== -->
+    <section class="profile">
+      <div class="wrap">
+        <div class="profile__layout">
+          <h2 class="profile__header">講師プロフィール<br>ナタリー</h2>
+          <div class="profile__top">
+            <div class="profile__visual">
+              <img src="assets/profile.png" alt="ナタリー" width="768" height="1024" loading="lazy" />
+            </div>
+            <ul class="profile__titles">
+              <li>GWCコミュニティ主宰</li>
+              <li>法人2社オーナー</li>
+              <li>ローンチプロデューサー</li>
+              <li>オーストラリアビジネス大使</li>
+              <li>海外在住12年、通訳歴20年</li>
+              <li>フランス語・英語・日本語トリリンガル</li>
+            </ul>
+          </div>
+          <div class="profile__bio">
+            <p>英会話学校マネジメントに携わった後、国立大学大学院、フリーランスのフランス語通訳としてキャリアの後、「バイリンガル教育」のためにフランスへ移住。</p>
+            <p><span class="profile__accent">離婚・失業・無職、さらに銀行口座残高マイナスとどん底の海外でゼロから起業</span></p>
+            <p>その後オーストラリアで2度目の海外起業での留学ビジネスもコロナ禍で不調に。</p>
+            <p>この2度の逆境から生まれた場所や時間に縛られない<span class="profile__accent">「本質的なオンラインビジネスモデル」</span>が誕生。</p>
+            <p>現在は<strong>法人2社CEO、オーストラリアビジネス大使。ローンチプロデュースでは8桁の売上</strong>を上げ続けている。</p>
+            <p>世界中の起業家が集い、<span class="profile__accent">累計売上1億円超え</span><strong>コミュニティ「GWC」を主宰。</strong></p>
+            <p>「コーチング×IT仕組み化×波動調整」を融合した独自メソッドにより、ゼロからの独立・起業家を多数輩出。</p>
+            <p>単なるノウハウ提供に留まらず、海外在住者を中心とした世界規模のネットワークを活かし、チームプロジェクトや相互支援を通じて実戦で売上を創出する<strong>「唯一無二のプラットフォーム」</strong>を提供している。</p>
+            <p>日常を離れた非日常空間で、ビジネスを加速させる。</p>
+            <p>海外リトリートや国内ビジネスキャンプなど、五感を刺激するリアルな超実践の学びも提供している。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__links">
+        <a class="footer__link" href="https://lp.gwinwin.net/p/privacy" target="_blank" rel="noopener noreferrer">プライバシーポリシー</a>
+        <a class="footer__link" href="https://lp.gwinwin.net/p/tokusyo" target="_blank" rel="noopener noreferrer">特定商取引法に基づく表記</a>
+        <a class="footer__link" href="https://lp.gwinwin.net/p/contact" target="_blank" rel="noopener noreferrer">会社概要</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = "journal30_offer_deadline_v3";
+      var HOURS = 72;
+
+      function getDeadline() {
+        try {
+          var s = localStorage.getItem(STORAGE_KEY);
+          return s ? parseInt(s, 10) : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function setDeadlineFromNow() {
+        var end = Date.now() + HOURS * 60 * 60 * 1000;
+        try {
+          localStorage.setItem(STORAGE_KEY, String(end));
+        } catch (e) {}
+        return end;
+      }
+
+      var timers = document.querySelectorAll(".js-countdown, #countdown");
+      var deadline = getDeadline();
+      if (!deadline) {
+        deadline = setDeadlineFromNow();
+      }
+
+      function render() {
+        var now = Date.now();
+        var ms = Math.max(0, deadline - now);
+        var totalSec = Math.floor(ms / 1000);
+        var days = Math.floor(totalSec / 86400);
+        var hours = Math.floor((totalSec % 86400) / 3600);
+        var seconds = totalSec % 60;
+        var text = days + "日" + hours + "時間" + seconds + "秒";
+        for (var i = 0; i < timers.length; i++) {
+          timers[i].textContent = text;
+        }
+      }
+
+      render();
+      setInterval(render, 1000);
+    })();
+  </script>
+</body>
+</html>
